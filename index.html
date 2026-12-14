@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anderson Germano de Souza | Analista de Dados &amp; BI - Bússola Analítica</title>
+    <meta name="description" content="Portfólio de Anderson Germano de Souza - Analista de Dados &amp; BI e Ciência de Dados Júnior. Projetos com Python, SQL, Excel avançado e visualização de dados."/>
+
+    <!-- Ícone da aba do navegador (opcional: crie depois em assets/img/favicon.svg) -->
+    <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg"/>
+    
+    <!-- Fontes do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Folha de estilos principal -->
+    <link rel="stylesheet" href="./css/style.css"/>
+
+</head>
+<body>
+    <!-- NAVEGAÇÃO SUPERIOR -->
+
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="#inicio" class="brand" aria-label="Anderson Germano de Souza - Início">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                    </svg>
+                </span>
+                <span>Anderson Germano de Souza</span>
+            </a>
+
+            <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+
+            <nav class="nav-links" id="navLinks" aria-label="Menu principal">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#habilidades">Habilidades &amp; Formação</a>
+                <a href="#contato" class="nav-cta">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. SEÇÃO INÍCIO (HERO) -->
+        <section id="inicio" class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot" aria-hidden="true"></span>
+                        <span>Bússola Analítica &bull; Portfólio v1.0</span>
+                    </div>
+
+                    <p class="hero-name">Olá, eu sou o Anderson</p>
+                    <h1 class="hero-title">Analista de Dados &amp; BI <span>e Ciência de Dados Júnior</span></h1>
+
+                    <p class="hero-subtitle">
+                        Transformo dados brutos em decisões claras e processos mais inteligentes. Graduado em Análise de Sistemas com MBA em Data Science e Analytics, uno experiência prática de processos industriais com Python, SQL, Excel avançado e visualização de dados.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+
+                        <!-- EDITAR AQUI: Salve seu PDF ma pasta assets/docs/ com esse nome ou troque pelo link do Google Drive -->
+                        <a href="./assets/docs/curriculo-anderson-germano-de-souza-2026-12.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Baixar Currículo
+                        </a>
+
+                        <a href="#contato" class="btn btn-ghost">Entrar em Contato &rarr;</a>
+                    </div>
+                </div>
+
+                <aside class="hero-card" aria-label="Resumo de perfil">
+                    <p class="hero-card-title">Resumo para Recrutadores</p>
+                    <div class="hero-highlights">
+                        <div class="hero-highlight-item">
+                            <div class="hero-highlight-icon">01</div>
+                            <div>
+                                <strong>Objetivo Profissional</strong>
+                                <span>Analista de Dados &amp; BI (e aberto a Ciência de Dados Júnior)</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-highlight-item">
+                            <div class="hero-highlight-icon">02</div>
+                            <div>
+                                <strong>Stack Principal</strong>
+                                <span>Python, SQL, Excel Avançado, Estatística e Visualização de Dados</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-highlight-item">
+                            <div class="hero-highlight-icon">03</div>
+                            <div>
+                                <strong>Formação Sólida</strong>
+                                <span>ADS concluído + MBA em Data Science &amp; Analytics (USP/Esalq)</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-highlight-item">
+                            <div class="hero-highlight-icon">04</div>
+                            <div>
+                                <strong>Diferencial de Negócio</strong>
+                                <span>Visão prática de chão de fábrica, RH, prazos e melhoria de processos</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 2. SEÇÃO SOBRE MIM -->
+
+        <section id="sobre" class="section section--alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Trajetória</span>
+                    <h2 class="section-title">Sobre Mim</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            Olá! Sou Anderson Germano de Souza, curioso por natureza e apaixonado por entender como os processos funcionam para encontrar formas mais simples e inteligentes de resolver problemas.
+                        </p>
+                        <p>
+                            Ao longo da minha trajetória profissional em diferentes áreas, sempre tive afinidade com organização e análise de informações - mas foi na <strong>General Motors</strong> (2008-2019) que minha vivência prática com dados realmente ganhou força. Até 2015, atuei na linha de produção e com sistemas eletrônicos, em seguida, passei para a área administrativa de RH apoiando o controle de treinamentos de segurança em parceria com o SENAI. Diante do desafio de acompanhar prazos e evitar vencimentos de treinamentos de centenas de colaboradores, criei uma planilha dinâmica e automatizada em Excel que identificava pendências em poucos cliques — um trabalho que reduziu falhas operacionais e me rendeu um reconhecimento interno.
+                        </p>
+                        <p>
+                            Essa experiência despertou de vez minha vontade de ir além das planilhas e mergulhar na tecnologia. Atuei com dados e automação educacional na DSOP, concluí a graduação em Análise e Desenvolvimento de Sistemas, participei da Residência Tecnológica em Dados, IA e IoT no CPQD &amp; FIAP (Projeto Sentinela) e estou na reta final do MBA em Data Science e Analytics pela USP/ESALQ, utilizando Python como foco principal para análise e estatística.
+                        </p>
+                        <p>
+                            Hoje, combino minha visão prática de processos reais com ferramentas como Python, SQL, Excel avançado e fundamentos de BI e análise de dados para transformar informações em respostas claras. Estou em busca da minha oportunidade para atuar como Analista de Dados &amp; BI (ou Ciência de Dados Júnior), contribuindo com dedicação, curiosidade técnica e foco em resultados.
+                        </p>
+                    </div>
+
+                    <aside class="about-timeline" aria-label="Linha do tempo profissional">
+                        <h3>Da Operação aos Dados</h3>
+                        <div class="timeline-list">
+                            <div class="timeline-item">
+                                <span class="timeline-tag">General Motors (2008 - 2019)</span>
+                                <p>
+                                    Atuação na linha de produção e montagem/programação de módulos eletrônicos, construindo base prática de processos, qualidade e indicadores.
+                                </p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-tag">General Motors &bull; RH (2015 - 2019)</span>
+                                <p>
+                                    Transição para o apoio administrativo e controle de treinamentos de segurança (parceria SENAI), com automação em Excel para evitar vencimentos e reduzir falhas.
+                                </p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-tag">Base Técnica em TI</span>
+                                <p>
+                                    Graduação concluída em Análise e Desenvolvimento de Sistemas.
+                                </p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-tag">Dados, Automação &amp; IoT</span>
+                                <p>
+                                    Atuação com dados e automação educacional na DSOP e Residência Tecnológica (CPQD &amp; FIAP) com foco prático em análise, Python e sistemas.
+                                </p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-tag">Especialização em Dados</span>
+                                <p>
+                                    MBA em Data Science e Analytics pela USP/ESALQ (defesa do TCC prevista para jan/2027), com foco em análise de dados, estatística e Python.
+                                </p>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SEÇÃO PROJETOS -->
+
+        <section id="projetos" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Vitrine Técnica</span>
+                    <h2 class="section-title">Projetos em Destaque</h2>
+                    <p class="section-subtitle">
+                        Projetos práticos que conectam organização de dados, análise crítica e comunicação clara de resultados. Clique em <strong>Estudo de Caso</strong> para ver os bastidores completos.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- PROJETO #1-->
+                    <article class="project-card">
+                        <div>
+                            <div class="project-meta">
+                                <span class="project-number">Projeto #1</span>
+                                <span class="project-status">v1.0 Publicada</span>
+                            </div>
+
+                            <h3 class="project-title">Bússola Analítica (Este Site Portfólio)</h3>
+
+                            <p class="project-summary">
+                                <strong>Problema &amp; Solução:</strong> Vitrine digital interativa criada para apresentar minha transição para Dados &amp; BI além do currículo em PDF, utilizando planejamento modular, prototipagem com IA (Google AI Studio) e hospedagem web gratuita.
+                            </p>
+
+                            <div class="project-highlight">
+                                <strong>Aprendizados e Destaques:</strong> Estruturar uma narrativa de carreira clara e escaneável, equilibrando proximidade humana com objetividade técnica para avaliação rápida de recrutadores.
+                            </div>
+
+                            <div class="project-tags">
+                                <span class="tag">Arquitetura de Produto</span>
+                                <span class="tag">HTML / CSS / JS</span>
+                                <span class="tag">Google AI Studio</span>
+                                <span class="tag">UX Escaneável</span>
+                            </div>
+                        </div>
+
+                        <div class="project-actions">
+                            <button type="button" class="btn btn-primary btn-sm" onclick="openCaseModal('projeto-1')">
+                                Estudo de Caso
+                            </button>
+                            <!-- EDITAR AQUI: Link do repositório no GitHub -->
+                            <a href="#EDITAR-GITHUB-PROJETO-1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                GitHub (em breve)
+                            </a>
+                            <!-- EDITAR AQUI: Link do site publicado -->
+                            <a href="#EDITAR-DEMO-PROJETO-1" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                                Demo / Site (em breve)
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- PROJETO #2 -->
+
+                    <article class="project-card">
+                        <div>
+                            <div class="project-meta">
+                                <span class="project-number">Projeto #2</span>
+                                <span class="project-status">CPQD &amp; FIAP</span>
+                            </div>
+
+                            <h3 class="project-title">Projeto Sentinela (Edge AI, IoT &amp; Monitoramento)</h3>
+
+                            <p class="project-summary">
+                                <strong>Problema &amp; Solução:</strong> Sistema de detecção precoce de incêndios desenvolvido na Residência Tecnológica (CPQD &amp; FIAP), unindo visão computacional (YOLOv8/OpenCV), MQTT/Node-RED, Docker, InfluxDB e Grafana.
+                            </p>
+
+                            <div class="project-highlight">
+                                <strong>Aprendizados e Destaques:</strong> Coleta de dados em sensores e câmeras, comunicação via mensagens, armazenamento de séries temporais e visualização de métricas com foco em confiabilidade.
+                            </div>
+
+                            <div class="project-tags">
+                                <span class="tag">YOLOv8 / OpenCV</span>
+                                <span class="tag">MQTT &amp; Node-RED</span>
+                                <span class="tag">InfluxDB &amp; Grafana</span>
+                                <span class="tag">Docker</span>
+                            </div>
+                        </div>
+
+                        <div class="project-actions">
+                            <button type="button" class="btn btn-primary btn-sm" onclick="openCaseModal('projeto-2')">
+                                Estudo de Caso
+                            </button>
+                            <!-- EDITAR AQUI: Link do repositório no GitHub -->
+                            <a href="#EDITAR-GITHUB-PROJETO-2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                GitHub (em breve)
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- PROJETO #3 -->
+
+                    <article class="project-card">
+                        <div>
+                            <div class="project-meta">
+                                <span class="project-number">Projeto #3</span>
+                                <span class="project-status">Em Desenvolvimento</span>
+                            </div>
+
+                            <h3 class="project-title">Análise de Dados Criminais de Jaguariúna (SSP-SP)</h3>
+
+                            <p class="project-summary">
+                                <strong>Problema &amp; Solução:</strong> Exploração de dados oficiais da SSP-SP para transformar tabelas brutas em uma leitura clara de evolução, sazonalidade e distribuição por tipo de ocorrência no município de Jaguariúna usando Python, Excel e BI.
+                            </p>
+
+                            <div class="project-highlight">
+                                <strong>Aprendizados e Destaques:</strong> Limpeza e padronização de dados públicos, prevenção de dupla contagem entre categorias oficiais e comunicação transparente das limitações estatísticas.
+                            </div>
+
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Excel / BI</span>
+                                <span class="tag">Dados Públicos (SSP-SP)</span>
+                                <span class="tag">Análise Exploratória</span>
+                            </div>
+                        </div>
+
+                        <div class="project-actions">
+                            <button type="button" class="btn btn-primary btn-sm" onclick="openCaseModal('projeto-3')">
+                                Estudo de Caso
+                            </button>
+                            <!-- EDITAR AQUI: Link do repositório no GitHub -->
+                            <a href="#EDITAR-GITHUB-PROJETO-3" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                GitHub (em breve)
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD DISCRETO DE PRÓXIMO PROJETO -->
+                    <div class="project-card project-card--upcoming">
+                        <span class="upcoming-badge">Em Planejamento</span>
+                        <div class="upcoming-text">
+                            <h3>Próximo Projeto: Modelagem SQL &amp; Dashboard de Indicadores Operacionais</h3>
+                            <p>
+                                Projeto em preparação para demonstrar consultas analíticas em SQL (CTEs, joins e agregações) conectadas a um painel de acompanhamento de prazos, gargalos e eficiência operacional.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SEÇÃO HABILIDADES & FORMAÇÃO -->
+
+        <section id="habilidades" class="section section--alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Competências &amp; Base Acadêmica</span>
+                    <h2 class="section-title">Habilidades &amp; Formação</h2>
+                    <p class="section-subtitle">
+                        Combinação de ferramentas analíticas, base de engenharia de software e vivência real em processos.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="info-card">
+                        <div class="info-card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="20" x2="18" y2="10"></line>
+                                <line x1="12" y1="20" x2="12" y2="4"></line>
+                                <line x1="6" y1="20" x2="6" y2="14"></line>
+                            </svg>
+                        </div>
+                        <h3>Dados, BI e Análise</h3>
+                        <p>
+                            Excel avançado (planilhas dinâmicas e automação), Python (análise de dados, estatística e automação), SQL e fundamentos de Business Intelligence / visualização de dados.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Sistemas, IoT e Ferramentas</h3>
+                        <p>
+                            Análise e Desenvolvimento de Sistemas, C/C++, Linux, Git/GitHub, Docker, MQTT, noções de Cloud (AWS / Google Cloud) e visão computacional/IoT.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                            </svg>
+                        </div>
+                        <h3>Visão de Processos &amp; Negócio</h3>
+                        <p>
+                            Atuação na indústria automotiva (General Motors, 2008-2019) e na educação (DSOP), com foco em indicadores, prazos, automação de rotinas, conformidade e resolução de problemas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="education-box">
+                    <h3 class="education-title">Formação Acadêmica &amp; Complementar</h3>
+                    <div class="education-list">
+                        <div class="edu-item">
+                            <span class="edu-status">Defesa do TCC prevista: jan/2027</span>
+                            <h4>MBA em Data Science e Analytics</h4>
+                            <p>
+                                USP/ESALQ &mdash; Estatística aplicada, modelagem preditiva e machine learning, séries temporais, análise exploratória, manipulação/visualização de dados e fundamentos de big data e deploy com Python.
+                            </p>
+                        </div>
+
+                        <div class="edu-item">
+                            <span class="edu-status">Concluída</span>
+                            <h4>Análise e Desenvolvimento de Sistemas</h4>
+                            <p>
+                                Graduação tecnológica com base em lógica de programação, modelagem e banco de dados, engenharia de software e estruturação de soluções computacionais.
+                            </p>
+                        </div>
+
+                        <div class="edu-item">
+                            <span class="edu-status">Base Técnica &amp; Complementar</span>
+                            <h4>Formações Complementares</h4>
+                            <p>
+                                Técnico em Eletroeletrônica (ETEC Jorge Street), Residência Tecnológica em IA, IoT e Embarcados (CPQD &amp; FIAP), formações pela USP ICMC, EBAC e SENAI, além da trilha Hackers do Bem.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SEÇÃO CONTATO -->
+
+        <section id="contato" class="section">
+            <div class="container">
+                <div class="contact-card">
+                    <div>
+                        <h2>Vamos conversar sobre dados, processos e oportunidades?</h2>
+                        <p>
+                            Se você é recrutador(a), gestor(a) ou profissional da área e busca alguém dedicado, com raciocínio analítico e vivência real de processos para atuar em <strong>Dados &amp; BI</strong> ou <strong>Ciência de Dados Júnior</strong>, será um prazer trocar uma ideia.
+                        </p>
+                    </div>
+
+                    <div class="contact-links">
+                        <!-- EDITAR AQUI: URL do seu perfil no LinkedIn -->
+                        <a href="https://www.linkedin.com/in/anderson-germano-de-souza-05346874" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <!-- EDITAR AQUI: URL do seu perfil no GitHub -->
+                        <a href="https://github.com/Saudannha" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+
+                        <!-- EDITAR AQUI: Seu e-mail real -->
+                         <a href="mailto:saudannha@gmail.com" class="contact-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>E-mail</span>
+                         </a>
+
+                         <!-- EDITAR AQUI: Troque 5519999999999 pelo de 55 + DDD + número -->
+                        <a href="https://wa.me/5511983981068?text=Ol%C3%A1%20Anderson%2C%20vi%20seu%20portf%C3%B3lio%20B%C3%BAssola%20Anal%C3%ADtica%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> Anderson Germano de Souza &bull; Bússola Analítica (v1.0). Feito para transformar dados em clareza.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL INTERATIVO DE ESTUDO DE CASO (Preenchido pelo JavaScript) -->
+
+    <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <div>
+                    <p class="modal-eyebrow" id="modalEyebrow">Estudo de Caso</p>
+                    <h3 class="modal-title" id="modalTitle">Título do Projeto</h3>
+                </div>
+                <button type="button" class="modal-close" id="closeModalBtn" aria-label="Fechar estudo de caso">&times;</button>
+            </div>
+
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Scripts separados no final do body -->
+    <script src="./js/projects-data.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
