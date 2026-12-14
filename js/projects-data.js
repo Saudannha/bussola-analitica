@@ -17,8 +17,8 @@ const caseStudies = {
             'Versão 1.0 estruturada e pronta para publicação, com vitrine de projetos e estudo de caso interativo.',
         links: [
             /* EDITAR AQUI: Troque os "#" pelos links reais quando publicar */
-            { label: 'Site no ar (em breve)', url: '#EDITAR-DEMO-PROJETO-1'},
-            { label: 'Repositório no GitHub (em breve)', url: '#EDITAR-GITHUB-PROJETO-1'}
+            { label: 'Site no ar', url: 'https://saudannha.github.io/bussola-analitica/'},
+            { label: 'Repositório no GitHub', url: 'https://github.com/Saudannha/bussola-analitica'}
         ]
     },
 
