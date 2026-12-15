@@ -28,31 +28,28 @@ const caseStudies = {
         problem:
             'Desenvolvido durante a Residência Tecnológica em Dados, IA e IoT (CPQD & FIAP, mar/2025 - abr/2026), o projeto teve como objetivo prototipar um sistema fim-a-fim de detecção precoce de incêndios unindo visão computacional na borda, coleta de sensores e acompanhamento de métricas.',
         solution:
-            'Desenvolvimento de pipeline com visão computacional (YOLOv8 e OpenCV) em Raspberry Pi 5 e coleta de sensores em Raspberry Pi Pico, integração via MQTT e Node-RED, backend containerizado em Docker, banco de séries temporais InfluxDB e dashboards de monitoramento no Grafana.',
+            'Desenvolvimento de pipeline com visão computacional (YOLOv8 e OpenCV) em Raspberry Pi 5 e coleta de sensores em Raspberry Pi Pico 2W, integração via MQTT e Node-RED, backend containerizado em Docker, banco de séries temporais InfluxDB e dashboards de monitoramento no Grafana.',
         challenges:
             'Lidar com hardware restrito, latência, estabilidade da comunicação entre módulos e organização de séries temporais, fortalecendo a base prática em dados do sensor ao painel e leitura confiável de métricas.',
         result:
-            'Protótipo funcional construído na residência tecnológica, demonstrando visão prática de coleta, processamento, armazenamento temporal e visualização de dados.',
-        links: [
-            /* EDITAR AQUI: Troque pelo link real do repositório quando subir no GitHub */
-            { label: 'Repositório no GitHub (em breve)', url: '#EDITAR-GITHUB-PROJETO-2'}
-        ]
+            'Protótipo funcional validado na residência tecnológica, demonstrando integração ponta a ponta do sensor ao painel de séries temporais. Nota: o código-fonte permanece privado em conformidade com a política de propriedade intelectual do programa (CPQD & FIAP).',
+        links: []
     },
 
     'projeto-3': {
         eyebrow: 'Projeto #3 - Estudo de Caso',
         title: 'Análise de Dados Criminais de Jaguariúna (SSP-SP)',
         problem:
-            'Explorar e organizar os dados estatísticos oficiais de segurança pública da SSP-SP com foco no município de Jaguariúna, transformando tabelas brutas em uma leitura clara de evolução, sazonalidade e distribuição por tipo de ocorrência.',
+            'Transformar 26 planilhas anuais brutas (.xlsx) das estatísticas oficiais de ocorrências policiais da SSP-SP para Jaguariúna (2001-2026) em uma base analítica estruturada (tidy data), permitindo analisar evolução histórica, natureza criminal e sazonalidade sem distorções estatísticas.',
         solution:
-            'Coleta de dados públicos da SSP-SP para Jaguariúna (recorte municipal/período a definir), limpeza e padronização dos dados, criação de gráficos/indicadores e síntese de achados (Python, Excel/BI).',
+            'Desenvolvimento de pipeline ETL automatizado em Python (pandas e openpyxl) com inspeção de schema, padronização de categorias, separação entre boletins de ocorrência e contagem de vítimas, remoção de subtotais embutidos e análise exploratória (matplotlib e seaborn) com visualização de séries temporais e sazonalidade.',
         challenges:
-            'Evitar dupla contagem entre categorias/filtros oficiais, interpretar oscilações em séries municipais e comunicar limitações dos dados oficiais com clareza.',
+            'Prevenir dupla contagem causada pela mistura entre linhas de vítimas e ocorrências, filtrar subtotais embutidos (como Total de Estupro e Total de Roubo - Outros), tratar a quebra metodológica oficial de julho/2001 e realizar comparação justa entre anos parciais (Jan–Out de 2025 vs. 2026).',
         result:
-            'Estudo de caso em desenvolvimento, com estrutura analítica definida para publicação de notebook e painel resumo.',
+            'Pipeline reproduzível publicado no GitHub revelando que crimes patrimoniais sem violência (furtos) somaram 59,9% das ocorrências no decênio 2016–2025, setembro apresenta pico sazonal acima de 210 ocorrências/mês (mais que o dobro da média mensal de 104,3) e o acumulado Jan–Out de 2026 teve queda de 27,7% (-303 ocorrências) frente ao mesmo período de 2025.',
         links: [
             /* EDITAR AQUI: Troque pelo link real do repositório quando subir no GitHub */
-            { label: 'Repositório no GitHub (em breve)', url: '#EDITAR-GITHUB-PROJETO-3'}
+            { label: 'Ver no GitHub', url: 'https://github.com/Saudannha/ssp-jaguariuna-analise-criminal'}
         ]
     }
 };
