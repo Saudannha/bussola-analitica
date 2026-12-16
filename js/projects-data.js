@@ -26,13 +26,13 @@ const caseStudies = {
         eyebrow: 'Projeto #2 - Estudo de Caso',
         title: 'Projeto Sentinela (Edge AI, IoT & Monitoramento)',
         problem:
-            'Desenvolvido durante a Residência Tecnológica em Dados, IA e IoT (CPQD & FIAP, mar/2025 - abr/2026), o projeto teve como objetivo prototipar um sistema fim-a-fim de detecção precoce de incêndios unindo visão computacional na borda, coleta de sensores e acompanhamento de métricas.',
+            'Monitoramento orbitais tradicionais possuem baixa resolução temporal (horas e dias), atrasando a resposta inicial a focos de incêndio. Desenvolvido na Residência Tecnológica em Dados, IA e IoT (CPQD & FIAP, mar/2025 - abr/2026), o Sentinela buscou prototipar uma rede terrestre de baixo custo para detecção precoce em tempo real com processamento na borda.',
         solution:
-            'Desenvolvimento de pipeline com visão computacional (YOLOv8 e OpenCV) em Raspberry Pi 5 e coleta de sensores em Raspberry Pi Pico 2W, integração via MQTT e Node-RED, backend containerizado em Docker, banco de séries temporais InfluxDB e dashboards de monitoramento no Grafana.',
+            'Arquitetura multimodal em duas camadas: (1) Nó de Borda com Raspberry Pi 5 (8GB) executando visão computacional com YOLOv8n (640x640) e câmera NoIR dia/noite, integrado via USB serial a um Raspberry Pi Pico com sensores DHT-22 (temperatura/umidade) e MG-811 (CO₂); e (2) Backend containerizado em Docker com broker MQTT (Mosquitto), orquestração em Node-RED, séries temporais no InfluxDB e dashboards no Grafana.',
         challenges:
-            'Lidar com hardware restrito, latência, estabilidade da comunicação entre módulos e organização de séries temporais, fortalecendo a base prática em dados do sensor ao painel e leitura confiável de métricas.',
+            'Equilibrar acurácia e velocidade de inferência em hardware embarcado sem GPU dedicada (processamento multithread separando leitura serial a cada 10s e inferência contínua), reduzir falsos positivos combinando visão computacional com telemetria ambiental e manter baixo consumo energético para viabilizar operação autônoma.',
         result:
-            'Protótipo funcional validado na residência tecnológica, demonstrando integração ponta a ponta do sensor ao painel de séries temporais. Nota: o código-fonte permanece privado em conformidade com a política de propriedade intelectual do programa (CPQD & FIAP).',
+            'Protótipo funcional validado com taxa de 2 a 3 FPS na borda, latência de detecção local entre 300 e 500 ms, latência de ponta (do evento ao alerta no Grafana) inferior a 5 segundos e consumo médio estimado de ~8W por nó. Nota: código-fonte e documentação submetida permanecem privados conforme a política de propriedade intelectual do programa (CPQD & FIAP).',
         links: []
     },
 
