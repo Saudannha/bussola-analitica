@@ -306,11 +306,51 @@ button {
     margin-bottom: 32px;
 }
 
+.hero-stack-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 620px;
+    margin-bottom: 28px;
+}
+
+.hero-pill {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent-hover);
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-strong);
+    padding: 5px 11px;
+    border-radius: 999px;
+    box-shadow: var(--shadow-sm);
+}
+
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     align-items: center;
+}
+
+.hero-quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+    margin-top: 18px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.hero-quick-links a {
+    color: var(--accent-hover);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.hero-quick-links a:hover {
+    color: var(--teal);
 }
 
 .hero-card {
